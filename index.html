@@ -296,21 +296,26 @@
       }
 
       .hero {
-        padding-top: 30px;
-        padding-bottom: 30px;
+        padding: 30px 20px;
       }
 
-      h1 {
+      .hero h1 {
         font-size: 28px;
       }
 
       .hero-btn {
         width: 100%;
+        text-align: center;
       }
 
       .menu {
         display: flex;
         flex-direction: column;
+        align-items: center;
+      }
+
+      .yemek-karti {
+        width: 100%;
       }
 
       .hakkimizda {
@@ -323,11 +328,20 @@
       }
 
       .footer-ust {
-        display: flex;
-        flex-direction: column;
+        flex-wrap: wrap;
+        gap: 30px 10px;
       }
 
+      .footer-kolon:nth-child(1),
+      .footer-kolon:nth-child(2) {
+        width: calc(50% - 10px);
 
+      }
+
+      .footer-kolon:nth-child(3) {
+        width: 100%;
+
+      }
 
 
     }
@@ -345,9 +359,13 @@
        - .footer-ust 2 kolonlu olsun
        ============================================= */
 
-    @media (max-width:601px) and (max-width:1000px) {
+    @media (min-width:601px) and (max-width:1000px) {
       nav ul {
         gap: 15px;
+      }
+
+      .menu {
+        flex-wrap: wrap;
       }
 
 
@@ -371,11 +389,12 @@
       }
 
       .footer-kolon {
-        width: 45%;
+        width: calc(50% - 20px);
       }
 
       .yemek-karti {
-        width: 45%;
+        flex: none;
+        width: calc(50% - 10px);
       }
     }
 
@@ -393,9 +412,9 @@
        Sonra bu @media içinde tekrar gösterin.
        ============================================= */
 
-    @media (max-width:1001px) {
+    @media (min-width:1001px) {
       .siparis-btn {
-        display: inline-block;
+        display: block;
       }
 
       .hero-btn {
