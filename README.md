@@ -1,17 +1,20 @@
 # Responsive Restoran Uygulaması 
 
-Bu proje, HTML5 ve CSS3 kullanılarak geliştirilmiş, tüm mobil cihazlar ve tabletlerle uyumlu bir restoran web sitesi arayüzüdür.
+Bu proje, **İleri Web Tasarımı** dersi kapsamında, modern web standartlarına uygun olarak geliştirilmiş bir ödev-uygulama çalışmasıdır.
 
-##  Projenin Amacı
-Bir Front-end geliştirici adayı olarak, kullanıcı deneyimini (UX) en üst düzeye çıkarmak için **Responsive Design** (Duyarlı Tasarım) prensiplerini gerçek bir senaryo üzerinde uygulamayı amaçladım.
+##  Proje Hakkında
+Ders sürecinde teorik olarak gördüğümüz **Responsive Design** (Duyarlı Tasarım) prensiplerini pratiğe dökmek amacıyla hazırlanmıştır. Bir restoranın menü ve karşılama ekranının farklı cihazlarda nasıl görünmesi gerektiğini simüle eder.
 
-##  Teknik Yetkinlikler
- **HTML5:** Semantik yapı ve temiz içerik kurgusu.
- **CSS3:** Flexbox yerleşimi ve gelişmiş Media Queries kullanımı.
- **Responsive Workflow:** Farklı ekran çözünürlükleri için stil optimizasyonu.
+##  Teknik Detaylar
+* **HTML5:** Sayfa iskeleti ve semantik etiketleme yapısı.
+* **CSS3:** Sayfa düzeni için Flexbox kullanımı.
+* **Responsive:** Media Queries ile mobil, tablet ve masaüstü uyumluluğu.
 
-##  Çözülen Hatalar ve Optimizasyonlar
-Geliştirme sürecinde tespit ettiğim ve giderdiğim teknik detaylar:
- **Başlık Taşma Sorunu:** Mobil cihazlarda `.hero` bölümündeki başlıkların ekrana sığmaması sorunu Media Queries ile çözüldü.
- **Padding Ayarları:** İçeriğin mobil ekranlarda çok dar görünmemesi için iç boşluklar (padding) yeniden dengelendi.
- **Tipografi:** Yazı boyutları ekran büyüklüğüne göre okunabilirliği artıracak şekilde ölçeklendirildi.
+##  Derste Uygulanan Çözümler
+Uygulama sırasında karşılaşılan ve çözülen bazı kritik noktalar:
+* **Ekran Uyumluluğu:** Mobil cihazlarda `.hero` bölümündeki metinlerin ekrandan taşmaması için font boyutları optimize edildi.
+* **Boşluk Yönetimi:** Padding ve margin değerleri, dokunmatik ekranlardaki kullanıcı deneyimini (UX) iyileştirmek için yeniden düzenlendi.
+* **Görsel Düzen:** Menü öğelerinin ekran genişliğine göre (örneğin mobilde tek sütun, masaüstünde çok sütun) dizilimi sağlandı.
+
+##  Geliştirici Notu
+Bu çalışma, bir ön-yüz (Front-End) geliştirici adayı olarak modern CSS tekniklerini ve hata ayıklama (debugging) süreçlerini kavramamda önemli bir adım olmuştur.
